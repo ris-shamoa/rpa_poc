@@ -1,0 +1,172 @@
+/* Header.css */
+:root {
+    --header-bg-light: #f8f9fa;
+    --header-border: #e9ecef;
+    --header-text-dark: #333;
+    --header-text-light: #666;
+    --primary-blue: #005eb8;
+}
+
+.bcbs-header {
+    font-family: 'Inter', system-ui, sans-serif;
+    width: 100%;
+    border-bottom: 1px solid var(--header-border);
+}
+
+/* Row 1: Utility Bar */
+.utility-bar {
+    background-color: var(--header-bg-light);
+    padding: 8px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.85rem;
+    color: var(--header-text-dark);
+}
+
+.utility-left {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.utility-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.utility-link {
+    text-decoration: none;
+    color: var(--header-text-dark);
+    cursor: pointer;
+}
+
+.utility-link:hover {
+    color: var(--primary-blue);
+    text-decoration: underline;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background: white;
+    border: 1px solid #ccc;
+    padding: 4px 8px;
+    border-radius: 2px;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    font-size: 0.85rem;
+    width: 100px;
+}
+
+.search-icon,
+.login-icon {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.login-area {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Row 2: Logo Bar */
+.logo-bar {
+    background: white;
+    padding: 20px 40px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-cross {
+    height: 40px;
+    /* Placeholder for the blue cross/shield logo */
+    width: auto;
+}
+
+.logo-text {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #555;
+}
+
+/* Row 3: Navigation Bar */
+.nav-bar {
+    background: white;
+    padding: 15px 40px;
+    border-bottom: 1px solid var(--header-border);
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-item {
+    color: var(--header-text-dark);
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.nav-item:hover {
+    color: var(--primary-blue);
+}
+
+.nav-arrow {
+    font-size: 0.7rem;
+    color: #999;
+}
+
+/* Breadcrumbs */
+.breadcrumb-bar {
+    padding: 20px 40px 0 40px;
+    font-size: 0.9rem;
+    color: var(--primary-blue);
+    background: #f9f9f9;
+    /* Blend with body bg usually */
+}
+
+.breadcrumb-item {
+    text-decoration: none;
+    color: var(--primary-blue);
+    cursor: pointer;
+}
+
+.breadcrumb-separator {
+    margin: 0 8px;
+    color: #999;
+}
+
+.breadcrumb-current {
+    color: #333;
+    font-weight: 500;
+}
+
+/* SVG Helpers */
+.svg-icon {
+    fill: currentColor;
+}
